@@ -24,22 +24,22 @@
   <img src="https://skillicons.dev/icons?i=aws,dynamodb,postgres,supabase,githubactions,figma" height="38" alt="Cloud, data and developer tools" />
   <br />
   <sub>AWS · DynamoDB · PostgreSQL · Supabase · GitHub Actions · Figma</sub>
-</p>Selected work
-MarginGuard · Python, Z3, FastAPI
-I built a verifier that checks Python billing code against pricing contracts and turns incorrect invoices into regression tests. On 20,000 synthetic programs, it caught 476 faults that boundary tests missed.
-Try the demo · Read the benchmarks
-
-RouteVision · PyTorch, YOLO11, OpenCV
-I turn football footage into route diagrams by tracking players and mapping their positions onto the field. On one 943-frame clip, camera motion compensation and a longer tracking buffer helped increase median track length from 10 to 17 frames over default ByteTrack.
-Watch a play · Compare trackers
-
-Listed. · SwiftUI, TypeScript, AWS
-I find it easier to pick between two movies than to give either one a score. Listed uses those head-to-head choices to build a personal ranking.
-
-Flowstate · Swift, AVFoundation, SwiftData
-A macOS study app with local session history and a camera experiment for labeling when a phone is visible without recording video.
-Research & datasets
-MarginBench · 6,712 Python billing functions across 992 synthetic contracts
-I tested whether showing a coding model an incorrect invoice helps it repair billing code. On 327 faulty programs, Qwen2.5-Coder-3B fixed 139 with counterexamples, 138 with boundary tests and 118 with example tests. Read the study
-
-More projects and experience on my portfolio →
+</p><h2>Selected work</h2><p>
+  <strong><a href="https://github.com/ayanpandoh/MarginGuard">MarginGuard</a></strong> · <sub>Python · Z3 · FastAPI</sub><br />
+  Checks Python billing code against pricing contracts and turns incorrect invoices into regression tests. On 20,000 synthetic programs, it caught <strong>476 faults that boundary tests missed</strong>.<br />
+  <a href="https://marginguard-seven.vercel.app/">Try the demo</a> · <a href="https://github.com/ayanpandoh/MarginGuard/blob/main/docs/BENCHMARKS.md">Benchmarks</a>
+</p><p>
+  <strong><a href="https://github.com/ayanpandoh/RouteVision">RouteVision</a></strong> · <sub>PyTorch · YOLO11 · OpenCV</sub><br />
+  Turns football footage into player route diagrams. On a 943-frame clip, I increased median track length from <strong>10 to 17 frames</strong> by switching trackers and compensating for camera motion.<br />
+  <a href="https://routevision.dev/">Watch a play</a> · <a href="https://github.com/ayanpandoh/RouteVision/blob/main/docs/TRACKING_VALIDATION.md">Compare trackers</a>
+</p><p>
+  <strong><a href="https://ayanpandoh.com/work/listed">Listed.</a></strong> · <sub>SwiftUI · TypeScript · AWS</sub><br />
+  I find it easier to pick between two movies than to score either one. Listed turns those head-to-head choices into a personal ranking.
+</p><p>
+  <strong><a href="https://ayanpandoh.com/work/flowstate">Flowstate</a></strong> · <sub>Swift · AVFoundation · SwiftData</sub><br />
+  A macOS focus app with local session history and a camera experiment for manually labeling phone visibility without recording video.
+</p><h2>Research &amp; datasets</h2><p>
+  <strong><a href="https://huggingface.co/datasets/apandoh2/MarginBench">MarginBench</a></strong> · <sub>6,712 Python functions · 992 synthetic contracts</sub><br />
+  Can an incorrect invoice help a model fix billing code? On 327 faulty programs, Qwen2.5-Coder-3B fixed 139 with counterexamples, 138 with boundary tests and 118 with example tests.<br />
+  <a href="https://github.com/ayanpandoh/MarginGuard/blob/main/docs/REPORT.md">Read the study</a>
+</p><p><a href="https://ayanpandoh.com/">More projects and experience on my portfolio →</a></p>
