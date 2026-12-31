@@ -34,7 +34,7 @@
   <a href="https://routevision.dev/">Watch a play</a> · <a href="https://github.com/ayanpandoh/RouteVision/blob/main/docs/TRACKING_VALIDATION.md">Compare trackers</a>
 </p><p>
   <strong><a href="https://ayanpandoh.com/work/listed">Listed.</a></strong> · <sub>SwiftUI · TypeScript · AWS</sub><br />
-  I find it easier to pick between two movies than to score either one. Listed turns those head-to-head choices into a personal ranking.
+  A social iOS app that turns head-to-head picks into personal rankings and scores out of 10 for movies and TV shows. In tests with 1,000 ranked titles, Listed placed a new title in <strong>10 comparisons or fewer</strong>.
 </p><p>
   <strong><a href="https://ayanpandoh.com/work/flowstate">Flowstate</a></strong> · <sub>Swift · AVFoundation · SwiftData</sub><br />
   A macOS focus app with local session history and a camera experiment for manually labeling phone visibility without recording video.
